@@ -1,0 +1,25 @@
+.star {
+    font-size: 2rem;
+    color: #ccc;
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+    transition: color 0.2s;
+}
+
+.star.full {
+    color: gold;
+}
+
+.star.half {
+    color: #ccc;
+}
+.star.half::before {
+    content: '\2605';
+    color: gold;
+    position: absolute;
+    left: 0;
+    width: 50%;
+    overflow: hidden;
+    display: inline-block;
+}
